@@ -1,0 +1,62 @@
+<div class="forecast-container">
+  <div class="search-section">
+    <h2>7-Day Weather Forecast</h2>
+    <div class="search-box">
+      <input
+        [(ngModel)]="city"
+        (keypress)="onKeyPress($event)"
+        type="text"
+        placeholder="Enter city name..."
+        class="search-input"
+      />
+      <button (click)="searchForecast()" class="btn-search" [disabled]="loading">
+        {{ loading ? 'Searching...' : 'Search' }}
+      </button>
+    </div>
+
+    <div *ngIf="error" class="error-message">
+      {{ error }}
+    </div>
+  </div>
+
+  <div *ngIf="loading" class="loading">
+    <p>Loading forecast data...</p>
+  </div>
+
+  <div *ngIf="!loading && forecasts.length === 0 && !error" class="no-forecast">
+    <p>Search for a city to see the 7-day forecast</p>
+  </div>
+
+  <div *ngIf="!loading && forecasts.length > 0" class="forecast-grid">
+    <div *ngFor="let forecast of forecasts" class="forecast-card">
+      <div class="card-date">
+        {{ formatDate(forecast.dt_txt) }}
+      </div>
+
+      <div class="card-weather">
+        <img
+          [src]="getWeatherIcon(forecast.weather[0].icon)"
+          [alt]="forecast.weather[0].main"
+          class="weather-icon"
+        />
+      </div>
+
+      <div class="card-temp">
+        <div class="temp-main">
+          {{ forecast.main.temp }}°C
+        </div>
+        <div class="temp-feel">
+          Feels: {{ forecast.main.feels_like }}°C
+        </div>
+      </div>
+
+      <div class="card-details">
+        <p><strong>Condition:</strong> {{ forecast.weather[0].main }}</p>
+        <p><strong>Humidity:</strong> {{ forecast.main.humidity }}%</p>
+        <p><strong>Pressure:</strong> {{ forecast.main.pressure }} hPa</p>
+        <p><strong>Wind Speed:</strong> {{ forecast.wind.speed }} m/s</p>
+        <p *ngIf="forecast.rain"><strong>Rain:</strong> {{ forecast.rain['3h'] }} mm</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,101 @@
+<header class="navbar">
+  <a class="navbar-brand">Hello {{ Name }}</a>
+
+  <div class="navbar-nav">
+    <div class="nav-item">
+      <button
+        *ngIf="Role === 'Admin' || Role === 'User'"
+        (click)="Forecast()"
+        class="nav-link"
+      >
+        Forecast
+      </button>
+      <button
+        *ngIf="Role === 'Admin'"
+        (click)="gotoDashboard()"
+        class="nav-link"
+      >
+        Dashboard
+      </button>
+      <button
+        (click)="checkweather()"
+        class="nav-link"
+      >
+        Weather Info
+      </button>
+      <button
+        (click)="logOut()"
+        class="nav-link signout-btn"
+      >
+        Sign out
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="outer">
+  <div class="container">
+    <div class="form-container">
+      <h2>Weather Entry Form</h2>
+      <form [formGroup]="weatherForm">
+        <div class="form-group">
+          <label for="city">City</label>
+          <input id="city" formControlName="City" class="form-control" />
+        </div>
+
+        <div class="form-group">
+          <label for="temperature">Temperature (°C)</label>
+          <input
+            id="temperature"
+            formControlName="Temperature"
+            class="form-control"
+            type="number"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="condition">Condition</label>
+          <input
+            id="condition"
+            formControlName="Condition"
+            class="form-control"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="humidity">Humidity (%)</label>
+          <input
+            id="humidity"
+            formControlName="Humidity"
+            class="form-control"
+            type="number"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="windspeed">Wind Speed (km/h)</label>
+          <input
+            id="windspeed"
+            formControlName="WindSpeed"
+            class="form-control"
+            type="number"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="date">Date</label>
+          <input
+            id="date"
+            formControlName="Date"
+            class="form-control"
+            type="date"
+          />
+        </div>
+
+        <button (click)="onSubmit()" type="submit" class="btn-submit">
+          Submit
+        </button>
+      </form>
+    </div>
+  </div>
+</div>

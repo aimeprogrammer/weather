@@ -1,0 +1,117 @@
+<header class="navbar">
+  <a class="navbar-brand">Hello {{ name }}</a>
+
+  <div class="navbar-nav">
+    <div class="nav-item">
+      <button (click)="checkweather()" class="nav-link">
+        Weather Info
+      </button>
+
+      <button (click)="logOut()" class="nav-link signout-btn">
+        Sign out
+      </button>
+    </div>
+  </div>
+</header>
+
+<div>
+  <div>
+    <main>
+      <h2>Employee List</h2>
+      <br />
+      <div class="table-responsive">
+        <table class="table table-striped table-sm">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Firstname</th>
+              <th scope="col">Lastname</th>
+              <th scope="col">Username</th>
+              <th scope="col">Email</th>
+              <th scope="col">Forecst Access</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let user of users; let i = index">
+              <td>{{ i + 1 }}</td>
+              <td>{{ user.firstName }}</td>
+              <td>{{ user.lastName }}</td>
+              <td>{{ user.username }}</td>
+              <td>{{ user.email }}</td>
+              <button
+                *ngIf="user.role !== 'Admin'"
+                (click)="Toggle(user.username)"
+                [ngClass]="{
+                  'button-green': user.role === 'None',
+                  'button-red': user.role === 'User'
+                }"
+              >
+                {{ user.role === "User" ? "Remove Access" : "Give Access" }}
+              </button>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</div>
+
+<div>
+  <div>
+    <main>
+      <h2>Weather Search History</h2>
+      <br />
+      <div class="table-responsive">
+        <table class="table table-striped table-sm">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">city</th>
+              <th scope="col">Search-Count</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let report of weatherreport; let i = index">
+              <td>{{ i + 1 }}</td>
+              <td>{{ report.city }}</td>
+              <td>{{ report.retrievalCount }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</div>
+
+<div>
+  <div>
+    <main>
+      <h2>Weather History Of A city</h2>
+      <br />
+      <div class="table-responsive">
+        <table class="table table-striped table-sm">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">City</th>
+              <th scope="col">Temperature</th>
+              <th scope="col">Condition</th>
+              <th scope="col">Humidity</th>
+              <th scope="col">WindSpeed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let report of weatherData; let i = index">
+              <td>{{ i + 1 }}</td>
+              <td>{{ report.city }}</td>
+              <td>{{ report.temperature }}</td>
+              <td>{{ report.condition }}</td>
+              <td>{{ report.humidity }}</td>
+              <td>{{ report.windSpeed }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</div>

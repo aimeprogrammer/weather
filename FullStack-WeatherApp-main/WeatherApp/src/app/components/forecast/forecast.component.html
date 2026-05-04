@@ -1,0 +1,108 @@
+<header class="navbar">
+  <a class="navbar-brand">Hello {{ Name }}</a>
+
+  <div class="navbar-nav">
+    <div class="nav-item">
+      <button (click)="gotoWeather()" class="nav-link">
+        Weather
+      </button>
+      <button
+        *ngIf="Role === 'Admin'"
+        (click)="EnterWeather()"
+        class="nav-link"
+      >
+        Weather_entry
+      </button>
+      <button
+        *ngIf="Role === 'Admin'"
+        (click)="gotoDashboard()"
+        class="nav-link"
+      >
+        Dashboard
+      </button>
+      <button (click)="logOut()" class="nav-link signout-btn">
+        Sign out
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <h2>5-Day Weather Forecast</h2>
+
+  <!-- Search Form -->
+  <div class="search-form">
+    <div class="input-group">
+      <input
+        type="text"
+        #location
+        name="location"
+        placeholder="Enter city name"
+        class="form-control"
+      />
+      <div class="input-group-append">
+        <button (click)="getWeather(location.value)" class="btn-search">
+          Search
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Display Weather Data -->
+  <div *ngIf="weatherData" class="weather-data">
+    <h3>Weather Forecast for {{ city }}</h3>
+
+    <div class="forecast-grid">
+      <!-- First day (bigger card) -->
+      <div class="forecast-card large">
+        <div class="card-body">
+          <img
+            [src]="
+              'http://openweathermap.org/img/wn/' +
+              weatherData.list[0].weather[0].icon +
+              '@2x.png'
+            "
+            alt="Weather Icon"
+            class="weather-icon"
+          />
+          <h4 class="card-title">
+            Date: {{ weatherData.list[0].dt_txt | date : "fullDate" }}
+          </h4>
+          <p class="card-text">
+            <strong>Temperature:</strong>
+            {{ weatherData.list[0].main.temp }}°C<br />
+            <strong>Weather:</strong>
+            {{ weatherData.list[0].weather[0].description }}
+          </p>
+        </div>
+      </div>
+
+      <!-- Next days (smaller cards) -->
+      <div
+        *ngFor="let forecast of weatherData.list.slice(1)"
+        class="forecast-card"
+      >
+        <div class="card-body">
+          <img
+            [src]="
+              'http://openweathermap.org/img/wn/' +
+              forecast.weather[0].icon +
+              '@2x.png'
+            "
+            alt="Weather Icon"
+            class="weather-icon"
+          />
+          <h5 class="card-title">
+            Date: {{ forecast.dt_txt | date : "fullDate" }}
+          </h5>
+          <p class="card-text">
+            <strong>Temperature:</strong>
+            {{ forecast.main.temp }}°C<br />
+            <strong>Weather:</strong>
+            {{ forecast.weather[0].description }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

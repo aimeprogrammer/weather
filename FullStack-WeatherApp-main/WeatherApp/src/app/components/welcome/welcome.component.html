@@ -1,0 +1,225 @@
+<div class="welcome-container cyber-theme">
+  <!-- WebGL Background Canvas -->
+  <canvas #webglCanvas class="webgl-background"></canvas>
+
+  <!-- Animated Navbar -->
+  <header class="navbar cyber-navbar">
+    <div class="navbar-brand">
+      <h1 class="cyber-neon-text">🌦️ Weather Services</h1>
+      <p class="user-greeting">Hello, {{ Name }}!</p>
+    </div>
+
+    <div class="navbar-menu">
+      <button
+        *ngIf="Role === 'Admin' || Role === 'User'"
+        (click)="Weather()"
+        class="nav-btn weather-btn cyber-btn"
+      >
+        <span class="btn-icon">☁️</span>
+        <span class="btn-text">Weather</span>
+      </button>
+      <button
+        *ngIf="Role === 'Admin' || Role === 'User'"
+        (click)="Forecast()"
+        class="nav-btn forecast-btn cyber-btn"
+      >
+        <span class="btn-icon">📅</span>
+        <span class="btn-text">Forecast</span>
+      </button>
+      <button
+        *ngIf="Role === 'Admin'"
+        (click)="gotoDashboard()"
+        class="nav-btn dashboard-btn cyber-btn"
+      >
+        <span class="btn-icon">📊</span>
+        <span class="btn-text">Dashboard</span>
+      </button>
+      <button
+        (click)="logOut()"
+        class="nav-btn signout-btn cyber-btn"
+      >
+        <span class="btn-icon">🚪</span>
+        <span class="btn-text">Sign Out</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section with 3D Elements -->
+  <section class="hero" (mousemove)="onHeroMouseMove($event)">
+    <div class="hero-3d-container">
+      <!-- 3D Weather Icons -->
+      <div class="hero-3d-icons">
+        <div class="weather-icon-3d sun-icon" [class.hovered]="hoveredIcon === 'sun'">
+          <app-weather-icon-3d type="sun" [size]="80" (mouseenter)="hoveredIcon = 'sun'" (mouseleave)="hoveredIcon = ''"></app-weather-icon-3d>
+        </div>
+        <div class="weather-icon-3d cloud-icon" [class.hovered]="hoveredIcon === 'cloud'">
+          <app-weather-icon-3d type="cloud" [size]="80" (mouseenter)="hoveredIcon = 'cloud'" (mouseleave)="hoveredIcon = ''"></app-weather-icon-3d>
+        </div>
+        <div class="weather-icon-3d rain-icon" [class.hovered]="hoveredIcon === 'rain'">
+          <app-weather-icon-3d type="rain" [size]="80" (mouseenter)="hoveredIcon = 'rain'" (mouseleave)="hoveredIcon = ''"></app-weather-icon-3d>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-content fade-in">
+      <h2 class="hero-title holographic-text">Welcome to Realtime Weather Services</h2>
+      <p class="hero-subtitle">
+        Get accurate, real-time weather information for cities around the globe
+      </p>
+      <div class="hero-cta">
+        <button
+          *ngIf="Role === 'Admin' || Role === 'User'"
+          (click)="Weather()"
+          class="cta-primary cyber-glow-btn"
+        >
+          🌍 Check Weather Now
+        </button>
+        <button
+          *ngIf="Role === 'Admin' || Role === 'User'"
+          (click)="Forecast()"
+          class="cta-secondary cyber-border-btn"
+        >
+          📊 View Forecast
+        </button>
+      </div>
+    </div>
+
+    <!-- Floating particles overlay -->
+    <div class="particles-overlay">
+      <span *ngFor="let i of [1,2,3,4,5,6,7,8]" class="particle particle-{{i}}">✦</span>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-container cyber-stats-section">
+    <div class="stats-background-grid"></div>
+    <div class="stats-container-inner">
+      <h2 class="stats-title holographic-text">Platform Statistics</h2>
+      <div class="stats-grid">
+        <div class="stat-card cyber-stat-card card-3d" *ngFor="let stat of displayedStats; let i = index" [style.animation-delay]="(i * 0.1) + 's'">
+          <div class="stat-card-inner">
+            <div class="stat-glow-ring"></div>
+            <div class="stat-icon">{{ stat.icon }}</div>
+            <div class="stat-value counter-text">{{ stat.value | number }}</div>
+            <div class="stat-label">{{ stat.label }}</div>
+            <div class="stat-hover-effect"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-container cyber-features-section">
+    <div class="features-background-animation"></div>
+    <div class="features-container-inner">
+      <div class="features-header">
+        <h2 class="holographic-text">Our Amazing Features</h2>
+        <p class="feature-subtitle">Everything you need to stay weather-ready</p>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card card-3d cyber-feature-card" *ngFor="let feature of features; let i = index" [style.animation-delay]="(i * 0.1) + 's'">
+          <div class="feature-card-inner">
+            <div class="feature-glow-orb"></div>
+            <div class="feature-icon-container">
+              <div class="feature-icon rotating-element">{{ feature.icon }}</div>
+            </div>
+            <h3 class="feature-title">{{ feature.title }}</h3>
+            <p class="feature-desc">{{ feature.desc }}</p>
+            <div class="feature-hover">
+              <span class="arrow pulse-arrow">→</span>
+            </div>
+            <div class="feature-hover-effect"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="benefits-container cyber-benefits-section">
+    <div class="benefits-particle-background"></div>
+    <div class="benefits-container-inner">
+      <h2 class="holographic-text">Why Choose Us?</h2>
+      <div class="benefits-grid">
+        <div class="benefit-item cyber-benefit-item 3d-card">
+          <div class="benefit-glow"></div>
+          <div class="benefit-content">
+            <span class="benefit-icon spinning-icon">✅</span>
+            <h4>Accurate Data</h4>
+            <p>98% accuracy rate powered by advanced algorithms</p>
+          </div>
+        </div>
+        <div class="benefit-item cyber-benefit-item 3d-card">
+          <div class="benefit-glow"></div>
+          <div class="benefit-content">
+            <span class="benefit-icon spinning-icon">⚡</span>
+            <h4>Lightning Fast</h4>
+            <p>Real-time updates delivered instantly</p>
+          </div>
+        </div>
+        <div class="benefit-item cyber-benefit-item 3d-card">
+          <div class="benefit-glow"></div>
+          <div class="benefit-content">
+            <span class="benefit-icon spinning-icon">🌍</span>
+            <h4>Global Coverage</h4>
+            <p>10,000+ cities worldwide at your fingertips</p>
+          </div>
+        </div>
+        <div class="benefit-item cyber-benefit-item 3d-card">
+          <div class="benefit-glow"></div>
+          <div class="benefit-content">
+            <span class="benefit-icon spinning-icon">🔒</span>
+            <h4>Secure & Private</h4>
+            <p>Your data is encrypted and protected</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Call to Action -->
+  <section class="final-cta cyber-final-cta">
+    <div class="cta-background-elements">
+      <div class="cta-glow-1"></div>
+      <div class="cta-glow-2"></div>
+    </div>
+    <div class="final-cta-content">
+      <h2 class="holographic-text cta-main-title">Start Exploring Weather</h2>
+      <p class="cta-description">Get real-time weather information and forecasts for any city</p>
+      <div class="cta-button-group">
+        <button
+          *ngIf="Role === 'Admin' || Role === 'User'"
+          (click)="Weather()"
+          class="cta-large cyber-glow-btn primary-cta-btn"
+        >
+          <span class="cta-icon">🌤️</span>
+          <span class="cta-text">Get Started Now</span>
+          <span class="cta-shine"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Real-time Weather Services. All rights reserved.</p>
+    <div class="footer-links">
+      <span *ngIf="Role === 'User'">👤 User Mode</span>
+      <span *ngIf="Role === 'Admin'">👨‍💼 Admin Mode</span>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" *ngIf="showModal">
+    <div class="modal-content">
+      <span class="modal-close" (click)="showModal = false">&times;</span>
+      <div class="modal-icon">⚠️</div>
+      <h2>Access Denied</h2>
+      <p>You don't have access to weather information. Please contact the administrator.</p>
+      <button (click)="showModal = false" class="modal-btn">Close</button>
+    </div>
+  </div>
+</div>

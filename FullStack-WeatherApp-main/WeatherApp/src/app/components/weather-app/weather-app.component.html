@@ -1,0 +1,97 @@
+<header class="navbar">
+  <a class="navbar-brand">Hello {{ Name }}</a>
+
+  <div class="navbar-nav">
+    <div class="nav-item">
+      <button
+        *ngIf="Role === 'Admin' || Role === 'User'"
+        (click)="Forecast()"
+        class="nav-link"
+      >
+        Forecast
+      </button>
+      <button
+        *ngIf="Role === 'Admin' || Role === 'User'"
+        (click)="ForecastDb()"
+        class="nav-link"
+      >
+        Weather
+      </button>
+      <button
+        *ngIf="Role === 'Admin'"
+        (click)="gotoDashboard()"
+        class="nav-link"
+      >
+        Dashboard
+      </button>
+      <button
+        *ngIf="Role === 'Admin'"
+        (click)="EnterWeather()"
+        class="nav-link"
+      >
+        Weather_entry
+      </button>
+      <button
+        (click)="logOut()"
+        class="nav-link signout-btn"
+      >
+        Sign out
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="city-container">
+  <form>
+    <div class="form-group">
+      <label class="form-label">Enter the city name</label>
+      <input
+        type="text"
+        placeholder="City Name?"
+        #location
+        name="location"
+        class="form-control"
+      />
+    </div>
+    <div class="button-group">
+      <button
+        (click)="checkWeather(location.value)"
+        class="btn-primary"
+        type="button"
+      >
+        Check Weather
+      </button>
+      <button
+        *ngIf="Role === 'Admin'"
+        (click)="saveWeatherData()"
+        class="btn-primary"
+        type="button"
+      >
+        Save Weather
+      </button>
+    </div>
+  </form>
+</div>
+
+<div class="container">
+  <div class="weather-wrapper">
+    <div class="weather-card">
+      <div class="weather-icon">
+        <img [src]="Url" class="weather-icon-img" />
+      </div>
+
+      <h1 class="temperature">{{ currentTemp }}º</h1>
+      <p class="location-text">{{ city }}, {{ country }}</p>
+    </div>
+  </div>
+  
+  <div class="lc-block">
+    <p><em>{{ localTime }}</em></p>
+    <p>Coordinates: {{ latitude }}º, {{ longitude }}º</p>
+    <p>Feels like: {{ feels_like }}ºC</p>
+    <p>Min Temp: {{ minTemp }}ºC</p>
+    <p>Weather Condition: {{ condition }}</p>
+    <p>Sunrise: {{ sunrise }}</p>
+    <p>Sunset: {{ sunset }}</p>
+  </div>
+</div>

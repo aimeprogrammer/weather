@@ -1,0 +1,225 @@
+// ====== DASHBOARD APP CYBERPUNK THEME ======
+// Matching the Welcome page cyberpunk theme
+
+// ====== VARIABLES ======
+$cp-primary: #00f3ff;
+$cp-secondary: #ff00ff;
+$cp-accent: #39ff14;
+$cp-warning: #ff3131;
+$cp-bg-dark: #0a0a0f;
+$cp-bg-panel: #12121a;
+$cp-text: #e0e0e0;
+
+// Animations
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes neonPulse {
+  0%, 100% { opacity: 1; filter: brightness(1); }
+  50% { opacity: 0.8; filter: brightness(1.2); }
+}
+
+// ====== GLOBAL STYLES ======
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a0f 0%, #1a0a2e 50%, #0a0a0f 100%);
+  padding: 20px;
+}
+
+// ====== NAVBAR ======
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(18, 18, 26, 0.95);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(0, 243, 255, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  .navbar-brand {
+    font-size: 18px;
+    font-weight: bold;
+    color: $cp-primary;
+    text-shadow: 0 0 10px $cp-primary, 0 0 20px $cp-primary;
+    animation: neonPulse 2s ease-in-out infinite;
+  }
+
+  .navbar-nav {
+    display: flex;
+    gap: 10px;
+  }
+
+  .nav-link {
+    padding: 8px 16px;
+    background: transparent;
+    border: 2px solid $cp-primary;
+    color: $cp-primary !important;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+
+    &:hover {
+      background: rgba($cp-primary, 0.15);
+      box-shadow: 0 0 20px rgba($cp-primary, 0.5);
+      transform: translateY(-2px);
+    }
+
+    &.signout-btn {
+      border-color: $cp-warning;
+      color: $cp-warning !important;
+      
+      &:hover {
+        background: rgba($cp-warning, 0.15);
+        box-shadow: 0 0 20px rgba($cp-warning, 0.5);
+      }
+    }
+  }
+}
+
+// ====== MAIN CONTENT ======
+main {
+  padding: 30px 20px;
+
+  h2 {
+    color: $cp-primary;
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    animation: slideIn 0.6s ease-out;
+  }
+}
+
+// ====== TABLE STYLES ======
+.table-responsive {
+  background: rgba(18, 18, 26, 0.8);
+  border: 1px solid rgba(0, 243, 255, 0.2);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 40px;
+  overflow-x: auto;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 30px rgba(0, 243, 255, 0.1);
+  animation: slideIn 0.6s ease-out;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+
+  thead {
+    tr {
+      th {
+        color: $cp-primary;
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        padding: 15px;
+        text-align: left;
+        border-bottom: 2px solid rgba(0, 243, 255, 0.3);
+        text-shadow: 0 0 5px rgba(0, 243, 255, 0.3);
+      }
+    }
+  }
+
+  tbody {
+    tr {
+      td {
+        color: $cp-text;
+        padding: 15px;
+        border-bottom: 1px solid rgba(0, 243, 255, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      &:hover {
+        background: rgba(0, 243, 255, 0.05);
+      }
+    }
+  }
+}
+
+// ====== BUTTONS ======
+.button-green {
+  background: linear-gradient(135deg, $cp-accent 0%, darken($cp-accent, 10%) 100%);
+  color: $cp-bg-dark;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(57, 255, 20, 0.4);
+  }
+}
+
+.button-red {
+  background: linear-gradient(135deg, $cp-warning 0%, darken($cp-warning, 10%) 100%);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 49, 49, 0.4);
+  }
+}
+
+// ====== RESPONSIVE ======
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  main {
+    padding: 15px 10px;
+
+    h2 {
+      font-size: 20px;
+    }
+  }
+
+  .table-responsive {
+    padding: 10px;
+  }
+
+  table {
+    thead tr th,
+    tbody tr td {
+      padding: 10px;
+      font-size: 12px;
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\20250413050109_newWeather.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250413050109_newWeather.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\controllers\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:controllers\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\models\\dto\u0027s\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:models\\dto\u0027s\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\migrations\\20240909114414_savehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:migrations\\20240909114414_savehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\models\\dto\u0027s\\weatherhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:models\\dto\u0027s\\weatherhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\models\\dto\u0027s\\userroletoggledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:models\\dto\u0027s\\userroletoggledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\models\\dto\u0027s\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:models\\dto\u0027s\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\models\\dto\u0027s\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:models\\dto\u0027s\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\models\\dto\u0027s\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:models\\dto\u0027s\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\models\\dto\u0027s\\weatherdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:models\\dto\u0027s\\weatherdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\migrations\\20240905113603_weatherdatatable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:migrations\\20240905113603_weatherdatatable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\helper\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:helper\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\angularauthapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:angularauthapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|c:\\users\\usha rani\\source\\repos\\sepcapstone\\.netcore\\angularauthapi\\angularauthapi\\migrations\\20240903134503_usertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D34294-3C31-4619-8D6D-9FAB3AD7D710}|AngularAuthApi.csproj|solutionrelative:migrations\\20240903134503_usertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20250413050109_newWeather.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\20250413050109_newWeather.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250413050109_newWeather.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\20250413050109_newWeather.cs",
+              "RelativeToolTip": "Migrations\\20250413050109_newWeather.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-13T05:01:09.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-05T11:33:47.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeatherData.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\WeatherData.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\u0027s\\WeatherData.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\WeatherData.cs",
+              "RelativeToolTip": "Models\\DTO\u0027s\\WeatherData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-05T11:33:37.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\u0027s\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\LoginDto.cs",
+              "RelativeToolTip": "Models\\DTO\u0027s\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-04T09:40:15.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-09-03T13:41:39.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T13:39:07.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T13:42:31.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherHistory.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\WeatherHistory.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\u0027s\\WeatherHistory.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\WeatherHistory.cs",
+              "RelativeToolTip": "Models\\DTO\u0027s\\WeatherHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-09T11:39:53.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherController.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Controllers\\WeatherController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherController.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Controllers\\WeatherController.cs",
+              "RelativeToolTip": "Controllers\\WeatherController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-09T11:40:58.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20240909114414_savehistory.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\20240909114414_savehistory.cs",
+              "RelativeDocumentMoniker": "Migrations\\20240909114414_savehistory.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\20240909114414_savehistory.cs",
+              "RelativeToolTip": "Migrations\\20240909114414_savehistory.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-09T11:44:14.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAALYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T13:48:38.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CityDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\CityDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\u0027s\\CityDto.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\CityDto.cs",
+              "RelativeToolTip": "Models\\DTO\u0027s\\CityDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-09T16:23:24.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Helper\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "Helper\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Helper\\PasswordHasher.cs",
+              "RelativeToolTip": "Helper\\PasswordHasher.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAArwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-04T02:07:49.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRoleToggleDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\UserRoleToggleDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\u0027s\\UserRoleToggleDto.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\UserRoleToggleDto.cs",
+              "RelativeToolTip": "Models\\DTO\u0027s\\UserRoleToggleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T05:21:33.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\User.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\u0027s\\User.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\User.cs",
+              "RelativeToolTip": "Models\\DTO\u0027s\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T13:27:25.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\u0027s\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Models\\DTO\u0027s\\RegisterDto.cs",
+              "RelativeToolTip": "Models\\DTO\u0027s\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-04T09:40:45.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20240905113603_WeatherDataTable.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\20240905113603_WeatherDataTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20240905113603_WeatherDataTable.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\20240905113603_WeatherDataTable.cs",
+              "RelativeToolTip": "Migrations\\20240905113603_WeatherDataTable.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-05T11:36:03.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-04T10:18:15.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20240903134503_usertable.cs",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\20240903134503_usertable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20240903134503_usertable.cs",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\Migrations\\20240903134503_usertable.cs",
+              "RelativeToolTip": "Migrations\\20240903134503_usertable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T13:45:04.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AngularAuthApi.csproj",
+              "DocumentMoniker": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\AngularAuthApi.csproj",
+              "RelativeDocumentMoniker": "AngularAuthApi.csproj",
+              "ToolTip": "C:\\Users\\Usha Rani\\source\\repos\\sepCapstone\\.Netcore\\AngularAuthApi\\AngularAuthApi\\AngularAuthApi.csproj",
+              "RelativeToolTip": "AngularAuthApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-09-03T13:29:32.775Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

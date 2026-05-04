@@ -1,0 +1,69 @@
+<div class="favorites-container">
+  <div class="header">
+    <h2>My Favorite Cities</h2>
+    <button (click)="toggleAddForm()" class="btn-add">
+      {{ showAddForm ? 'Cancel' : '+ Add City' }}
+    </button>
+  </div>
+
+  <div *ngIf="showAddForm" class="add-form">
+    <input
+      v-model="newCity"
+      [(ngModel)]="newCity"
+      type="text"
+      placeholder="Enter city name"
+      class="input-field"
+    />
+    <input
+      [(ngModel)]="newCountry"
+      type="text"
+      placeholder="Country (optional)"
+      class="input-field"
+    />
+    <button (click)="addFavorite()" class="btn-submit">Add Favorite</button>
+  </div>
+
+  <div *ngIf="loading" class="loading">Loading favorites...</div>
+
+  <div *ngIf="!loading && favorites.length === 0" class="no-favorites">
+    <p>No favorite cities yet. Add one to get started!</p>
+  </div>
+
+  <div *ngIf="!loading && favorites.length > 0" class="favorites-list">
+    <div *ngFor="let favorite of favorites" class="favorite-card">
+      <div class="card-header">
+        <h3>{{ favorite.city }}, {{ favorite.country }}</h3>
+        <button
+          (click)="removeFavorite(favorite.id)"
+          class="btn-remove"
+          title="Remove from favorites"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div *ngIf="getWeatherForCity(favorite.city)" class="weather-info">
+        <p>
+          <strong>Temperature:</strong>
+          {{ getWeatherForCity(favorite.city)?.main?.temp }}°C
+        </p>
+        <p>
+          <strong>Condition:</strong>
+          {{ getWeatherForCity(favorite.city)?.weather[0]?.main }}
+        </p>
+        <p>
+          <strong>Humidity:</strong>
+          {{ getWeatherForCity(favorite.city)?.main?.humidity }}%
+        </p>
+        <p>
+          <strong>Wind Speed:</strong>
+          {{ getWeatherForCity(favorite.city)?.wind?.speed }} m/s
+        </p>
+      </div>
+
+      <div *ngIf="!getWeatherForCity(favorite.city)" class="weather-loading">
+        Loading weather...
+      </div>
+    </div>
+  </div>
+</div>

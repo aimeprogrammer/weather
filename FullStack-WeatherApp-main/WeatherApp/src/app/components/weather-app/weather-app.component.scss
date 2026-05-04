@@ -1,0 +1,355 @@
+// ====== WEATHER APP CYBERPUNK THEME ======
+// Matching the Welcome page cyberpunk theme
+
+// ====== VARIABLES ======
+$cp-primary: #00f3ff;
+$cp-secondary: #ff00ff;
+$cp-accent: #39ff14;
+$cp-warning: #ff3131;
+$cp-bg-dark: #0a0a0f;
+$cp-bg-panel: #12121a;
+$cp-text: #e0e0e0;
+
+// Animations
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes neonPulse {
+  0%, 100% { opacity: 1; filter: brightness(1); }
+  50% { opacity: 0.8; filter: brightness(1.2); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes cyberFloat {
+  0%, 100% { transform: translateY(0); }
+  25% { transform: translateY(-10px); }
+  50% { transform: translateY(-20px); }
+  75% { transform: translateY(-10px); }
+}
+
+@keyframes borderGlow {
+  0%, 100% { box-shadow: 0 0 5px $cp-primary, 0 0 10px $cp-primary; }
+  50% { box-shadow: 0 0 10px $cp-secondary, 0 0 20px $cp-secondary; }
+}
+
+// ====== GLOBAL STYLES ======
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+// Main container - Cyberpunk dark theme
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a0f 0%, #1a0a2e 50%, #0a0a0f 100%);
+}
+
+// ====== NAVBAR ======
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(18, 18, 26, 0.95);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(0, 243, 255, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  .navbar-brand {
+    font-size: 18px;
+    font-weight: bold;
+    color: $cp-primary;
+    text-shadow: 0 0 10px $cp-primary, 0 0 20px $cp-primary;
+    animation: neonPulse 2s ease-in-out infinite;
+  }
+
+  .navbar-nav {
+    display: flex;
+    gap: 10px;
+  }
+
+  .nav-link {
+    padding: 8px 16px;
+    background: transparent;
+    border: 2px solid $cp-primary;
+    color: $cp-primary !important;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+
+    &:hover {
+      background: rgba($cp-primary, 0.15);
+      box-shadow: 0 0 20px rgba($cp-primary, 0.5);
+      transform: translateY(-2px);
+    }
+
+    &.signout-btn {
+      border-color: $cp-warning;
+      color: $cp-warning !important;
+      
+      &:hover {
+        background: rgba($cp-warning, 0.15);
+        box-shadow: 0 0 20px rgba($cp-warning, 0.5);
+      }
+    }
+  }
+}
+
+// ====== CITY CONTAINER ======
+.city-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: rgba(18, 18, 26, 0.8);
+  border: 1px solid rgba(0, 243, 255, 0.3);
+  border-radius: 16px;
+  backdrop-filter: blur(20px);
+  animation: slideIn 0.6s ease-out;
+  box-shadow: 0 0 30px rgba(0, 243, 255, 0.1);
+
+  .form-label {
+    display: block;
+    margin-bottom: 15px;
+    color: $cp-primary;
+    font-size: 16px;
+    font-weight: 600;
+    text-shadow: 0 0 5px rgba(0, 243, 255, 0.5);
+  }
+
+  .form-control {
+    width: 100%;
+    padding: 12px 16px;
+    background: rgba(10, 10, 15, 0.8);
+    border: 3px solid $cp-primary;
+    border-radius: 8px;
+    color: $cp-text;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    outline: none;
+
+    &:focus {
+      box-shadow: 0 0 20px rgba(0, 243, 255, 0.4);
+      border-color: $cp-primary;
+    }
+
+    &::placeholder {
+      color: rgba(224, 224, 224, 0.5);
+    }
+  }
+
+  .btn-primary {
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, $cp-primary 0%, darken($cp-primary, 10%) 100%);
+    color: $cp-bg-dark;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(0, 243, 255, 0.4);
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+}
+
+// ====== WEATHER CONTAINER ======
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+
+  .row {
+    margin-bottom: 30px;
+  }
+}
+
+.weather-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.weather-card {
+  background: rgba(18, 18, 26, 0.9);
+  border: 1px solid rgba(0, 243, 255, 0.3);
+  border-radius: 20px;
+  padding: 40px 60px;
+  text-align: center;
+  backdrop-filter: blur(20px);
+  box-shadow: 
+    0 0 30px rgba(0, 243, 255, 0.2),
+    0 0 60px rgba(0, 243, 255, 0.1),
+    inset 0 0 30px rgba(0, 243, 255, 0.05);
+  transition: all 0.4s ease;
+  animation: slideIn 0.6s ease-out;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 
+      0 0 40px rgba(0, 243, 255, 0.3),
+      0 0 80px rgba(0, 243, 255, 0.15);
+    border-color: rgba(0, 243, 255, 0.6);
+  }
+
+  .weather-icon {
+    margin-bottom: 20px;
+    animation: cyberFloat 4s ease-in-out infinite;
+    
+    img {
+      width: 120px;
+      height: 120px;
+      object-fit: contain;
+    }
+  }
+
+  .temperature {
+    font-size: 72px;
+    font-weight: bold;
+    color: $cp-primary;
+    text-shadow: 
+      0 0 10px $cp-primary,
+      0 0 20px $cp-primary,
+      0 0 40px $cp-primary;
+    margin-bottom: 10px;
+    animation: neonPulse 2s ease-in-out infinite;
+  }
+
+  p {
+    color: $cp-text;
+    font-size: 18px;
+    margin: 8px 0;
+  }
+}
+
+// ====== INFO SECTION ======
+.lc-block {
+  background: rgba(18, 18, 26, 0.8);
+  border: 1px solid rgba(0, 243, 255, 0.2);
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  margin-top: 30px;
+  backdrop-filter: blur(15px);
+  animation: slideIn 0.6s ease-out 0.2s both;
+
+  p {
+    color: $cp-text;
+    font-size: 15px;
+    margin: 10px 0;
+    
+    em {
+      color: $cp-secondary;
+      font-style: italic;
+    }
+  }
+
+  strong {
+    color: $cp-primary;
+    margin-right: 5px;
+  }
+}
+
+// ====== RESPONSIVE ======
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+
+    .navbar-nav {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+
+  .city-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .weather-card {
+    padding: 30px 20px;
+
+    .temperature {
+      font-size: 48px;
+    }
+
+    .weather-icon img {
+      width: 80px;
+      height: 80px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    .nav-link {
+      padding: 6px 12px;
+      font-size: 12px;
+    }
+  }
+
+  .city-container {
+    margin: 10px;
+    padding: 15px;
+
+    .form-control {
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      padding: 10px 16px;
+      font-size: 12px;
+    }
+  }
+
+  .weather-card {
+    padding: 20px 15px;
+
+    .temperature {
+      font-size: 36px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+}

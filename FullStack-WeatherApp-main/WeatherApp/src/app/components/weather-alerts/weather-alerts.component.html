@@ -1,0 +1,93 @@
+<div class="alerts-container">
+  <div class="header">
+    <h2>Weather Alerts</h2>
+    <button (click)="toggleAddForm()" class="btn-add">
+      {{ showAddForm ? 'Cancel' : '+ New Alert' }}
+    </button>
+  </div>
+
+  <div *ngIf="showAddForm" class="add-form">
+    <h3>Create Weather Alert</h3>
+
+    <div class="form-group">
+      <label>City</label>
+      <input
+        [(ngModel)]="newAlert.city"
+        type="text"
+        placeholder="Enter city name"
+        class="input-field"
+      />
+    </div>
+
+    <div class="form-group">
+      <label>Alert Type</label>
+      <select [(ngModel)]="newAlert.alertType" class="input-field">
+        <option value="">Select alert type</option>
+        <option *ngFor="let type of alertTypes" [value]="type">
+          {{ type }}
+        </option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Condition</label>
+      <select [(ngModel)]="newAlert.condition" class="input-field">
+        <option value="">Select condition</option>
+        <option *ngFor="let cond of conditions" [value]="cond">
+          {{ cond }}
+        </option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Threshold Value</label>
+      <input
+        [(ngModel)]="newAlert.thresholdValue"
+        type="number"
+        placeholder="e.g., 30"
+        class="input-field"
+      />
+    </div>
+
+    <button (click)="addAlert()" class="btn-submit">Create Alert</button>
+  </div>
+
+  <div *ngIf="loading" class="loading">Loading alerts...</div>
+
+  <div *ngIf="!loading && alerts.length === 0" class="no-alerts">
+    <p>No alerts set up yet. Create one to get started!</p>
+  </div>
+
+  <div *ngIf="!loading && alerts.length > 0" class="alerts-list">
+    <div *ngFor="let alert of alerts" class="alert-card" [ngClass]="alert.is_active ? 'active' : 'inactive'">
+      <div class="alert-header">
+        <div class="alert-info">
+          <h3>{{ alert.city }}</h3>
+          <p>{{ alert.alert_type }} Alert</p>
+        </div>
+        <div class="alert-controls">
+          <button
+            (click)="toggleAlert(alert)"
+            class="btn-toggle"
+            [ngClass]="alert.is_active ? 'on' : 'off'"
+          >
+            {{ alert.is_active ? 'Active' : 'Inactive' }}
+          </button>
+          <button
+            (click)="removeAlert(alert.id)"
+            class="btn-delete"
+            title="Delete alert"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="alert-details">
+        <p><strong>Condition:</strong> {{ alert.condition }}</p>
+        <p><strong>Threshold:</strong> {{ alert.threshold_value }}</p>
+        <p><strong>Created:</strong> {{ alert.created_at | date: 'short' }}</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,122 @@
+<div class="profile-container">
+  <div class="profile-header">
+    <div class="avatar">
+      <img
+        *ngIf="profile?.avatar_url"
+        [src]="profile?.avatar_url"
+        alt="Profile Avatar"
+      />
+      <div *ngIf="!profile?.avatar_url" class="avatar-placeholder">
+        {{ (username || '').charAt(0).toUpperCase() }}
+      </div>
+    </div>
+
+    <div class="profile-title">
+      <h2>{{ username }}</h2>
+      <p *ngIf="profile?.location">📍 {{ profile?.location }}</p>
+    </div>
+
+    <div class="profile-actions">
+      <button
+        (click)="toggleTheme()"
+        class="btn-theme"
+        [ngClass]="profile?.theme === 'dark' ? 'dark' : 'light'"
+      >
+        {{ profile?.theme === 'dark' ? '☀️ Light Mode' : '🌙 Dark Mode' }}
+      </button>
+      <button
+        (click)="toggleEditMode()"
+        class="btn-edit"
+        [disabled]="loading"
+      >
+        {{ isEditing ? 'Cancel' : 'Edit Profile' }}
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="loading" class="loading">Loading profile...</div>
+
+  <div *ngIf="!loading && !isEditing && profile" class="profile-info">
+    <div class="info-section">
+      <h3>Profile Information</h3>
+      <div class="info-item">
+        <label>Bio</label>
+        <p>{{ profile.bio || 'No bio added yet' }}</p>
+      </div>
+      <div class="info-item">
+        <label>Phone</label>
+        <p>{{ profile.phone || 'Not provided' }}</p>
+      </div>
+      <div class="info-item">
+        <label>Location</label>
+        <p>{{ profile.location || 'Not provided' }}</p>
+      </div>
+      <div class="info-item">
+        <label>Notifications</label>
+        <p>{{ profile.notifications_enabled ? 'Enabled' : 'Disabled' }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && isEditing" class="profile-edit">
+    <h3>Edit Profile</h3>
+
+    <div class="form-group">
+      <label>Bio</label>
+      <textarea
+        [(ngModel)]="editForm.bio"
+        placeholder="Tell us about yourself"
+        rows="4"
+        class="form-control"
+      ></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Avatar URL</label>
+      <input
+        [(ngModel)]="editForm.avatar_url"
+        type="url"
+        placeholder="https://example.com/avatar.jpg"
+        class="form-control"
+      />
+    </div>
+
+    <div class="form-group">
+      <label>Phone</label>
+      <input
+        [(ngModel)]="editForm.phone"
+        type="tel"
+        placeholder="Your phone number"
+        class="form-control"
+      />
+    </div>
+
+    <div class="form-group">
+      <label>Location</label>
+      <input
+        [(ngModel)]="editForm.location"
+        type="text"
+        placeholder="City, Country"
+        class="form-control"
+      />
+    </div>
+
+    <div class="form-group checkbox">
+      <input
+        [(ngModel)]="editForm.notifications_enabled"
+        type="checkbox"
+        id="notifications"
+      />
+      <label for="notifications">Enable notifications</label>
+    </div>
+
+    <div class="form-actions">
+      <button (click)="saveProfile()" class="btn-save" [disabled]="loading">
+        Save Changes
+      </button>
+      <button (click)="cancelEdit()" class="btn-cancel">
+        Cancel
+      </button>
+    </div>
+  </div>
+</div>

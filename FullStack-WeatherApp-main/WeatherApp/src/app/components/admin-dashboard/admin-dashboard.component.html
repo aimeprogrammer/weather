@@ -1,0 +1,95 @@
+<div class="admin-container">
+  <div class="admin-header">
+    <h1>📊 Admin Dashboard</h1>
+    <button (click)="refreshData()" class="btn-refresh" [disabled]="loading">
+      ↻ Refresh
+    </button>
+  </div>
+
+  <div *ngIf="error" class="error-banner">
+    <p>{{ error }}</p>
+  </div>
+
+  <div *ngIf="loading" class="loading">
+    <p>Loading dashboard data...</p>
+  </div>
+
+  <div *ngIf="!loading && stats" class="statistics-grid">
+    <div class="stat-card">
+      <div class="stat-value">{{ stats.totalUsers }}</div>
+      <div class="stat-label">Total Users</div>
+      <div class="stat-icon">👥</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-value">{{ stats.totalSearches }}</div>
+      <div class="stat-label">Total Searches</div>
+      <div class="stat-icon">🔍</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-value">{{ stats.totalWeatherRecords }}</div>
+      <div class="stat-label">Weather Records</div>
+      <div class="stat-icon">🌤️</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-value">{{ stats.activeAlerts }}</div>
+      <div class="stat-label">Active Alerts</div>
+      <div class="stat-icon">🚨</div>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && users.length > 0" class="users-section">
+    <div class="section-header">
+      <h2>Users Management</h2>
+      <input
+        [(ngModel)]="searchTerm"
+        type="text"
+        placeholder="Search by username or email..."
+        class="search-box"
+      />
+    </div>
+
+    <div class="table-responsive">
+      <table class="users-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Username</th>
+            <th>Email</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Role</th>
+            <th>Searches</th>
+            <th>Favorites</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let user of filteredUsers" [ngClass]="user.role === 'Admin' ? 'admin-row' : ''">
+            <td>{{ user.id }}</td>
+            <td>{{ user.username }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.firstName || '-' }}</td>
+            <td>{{ user.lastName || '-' }}</td>
+            <td>
+              <span class="role-badge" [ngClass]="'role-' + user.role.toLowerCase()">
+                {{ user.role }}
+              </span>
+            </td>
+            <td>{{ user.total_searches }}</td>
+            <td>{{ user.total_favorites }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-info">
+      <p>Showing {{ filteredUsers.length }} of {{ users.length }} users</p>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && users.length === 0" class="no-data">
+    <p>No user data available</p>
+  </div>
+</div>

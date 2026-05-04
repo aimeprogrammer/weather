@@ -1,0 +1,40 @@
+<div class="history-container">
+  <div class="header">
+    <h2>Search History</h2>
+    <div class="controls">
+      <button (click)="changeSortOrder()" class="btn-sort">
+        Sort by {{ sortBy === 'recent' ? 'Frequency' : 'Recent' }}
+      </button>
+      <button (click)="clearAllHistory()" class="btn-clear" *ngIf="history.length > 0">
+        Clear All
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="loading" class="loading">Loading search history...</div>
+
+  <div *ngIf="!loading && history.length === 0" class="no-history">
+    <p>No search history yet. Start searching for cities!</p>
+  </div>
+
+  <div *ngIf="!loading && history.length > 0" class="history-list">
+    <div *ngFor="let item of history" class="history-item">
+      <div class="item-info">
+        <h3>{{ item.city }}, {{ item.country }}</h3>
+        <div class="details">
+          <span class="search-count">🔍 Searched {{ item.search_count }} time(s)</span>
+          <span class="last-searched"
+            >Last: {{ item.last_searched | date: 'short' }}</span
+          >
+        </div>
+      </div>
+      <button
+        (click)="removeFromHistory(item.id)"
+        class="btn-delete"
+        title="Remove from history"
+      >
+        Delete
+      </button>
+    </div>
+  </div>
+</div>

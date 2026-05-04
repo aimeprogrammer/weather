@@ -1,0 +1,148 @@
+/* You can add global styles to this file, and also import other style files */
+@import url("app/assets/css/custom.css");
+
+/* Dark Mode Styling */
+body {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+
+  /* Dark mode for containers */
+  .favorites-container,
+  .history-container,
+  .alerts-container,
+  .profile-container,
+  .forecast-container,
+  .admin-container {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+  }
+
+  /* Dark mode for cards */
+  .favorite-card,
+  .history-item,
+  .alert-card,
+  .forecast-card,
+  .stat-card {
+    background-color: #2d2d2d;
+    border-color: #404040;
+    color: #e0e0e0;
+  }
+
+  /* Dark mode for forms */
+  .input-field,
+  .form-control,
+  .search-input,
+  .search-box,
+  input,
+  textarea,
+  select {
+    background-color: #2d2d2d;
+    border-color: #404040;
+    color: #e0e0e0;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #888;
+  }
+
+  /* Dark mode for tables */
+  .users-table {
+    background-color: #2d2d2d;
+
+    thead {
+      background-color: #1a1a1a;
+    }
+
+    tbody tr {
+      border-color: #404040;
+
+      &:hover {
+        background-color: #353535;
+      }
+    }
+  }
+
+  /* Dark mode for buttons */
+  .btn-add,
+  .btn-edit,
+  .btn-refresh,
+  .btn-search,
+  .btn-submit {
+    background-color: #0056b3;
+    color: white;
+  }
+
+  /* Dark mode for headers */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: #e0e0e0;
+  }
+
+  /* Dark mode for sections */
+  .section-header,
+  .admin-header {
+    background-color: #2d2d2d;
+    border-color: #404040;
+  }
+
+  /* Dark mode for info boxes */
+  .weather-info,
+  .info-section,
+  .details {
+    background-color: #2d2d2d;
+    border-color: #404040;
+  }
+
+  /* Dark mode for navigation and other elements */
+  .navbar,
+  .sidebar {
+    background-color: #1a1a1a;
+    border-color: #404040;
+  }
+}
+
+/* Animations for modern UI */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Apply animations to components */
+.favorite-card,
+.history-item,
+.alert-card,
+.forecast-card,
+.stat-card {
+  animation: fadeIn 0.3s ease-in;
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}

@@ -1,0 +1,202 @@
+// ====== WEATHER INPUT CYBERPUNK THEME ======
+// Matching the Welcome page cyberpunk theme
+
+$cp-primary: #00f3ff;
+$cp-secondary: #ff00ff;
+$cp-accent: #39ff14;
+$cp-warning: #ff3131;
+$cp-bg-dark: #0a0a0f;
+$cp-bg-panel: #12121a;
+$cp-text: #e0e0e0;
+
+// Animations
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+// Global Styles
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a0f 0%, #1a0a2e 50%, #0a0a0f 100%);
+}
+
+// Navbar
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(18, 18, 26, 0.95);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(0, 243, 255, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  .navbar-brand {
+    font-size: 18px;
+    font-weight: bold;
+    color: $cp-primary;
+    text-shadow: 0 0 10px $cp-primary, 0 0 20px $cp-primary;
+  }
+
+  .navbar-nav {
+    display: flex;
+    gap: 10px;
+  }
+
+  .nav-item {
+    display: flex;
+    gap: 10px;
+  }
+
+  .nav-link {
+    padding: 8px 16px;
+    background: transparent;
+    border: 2px solid $cp-primary;
+    color: $cp-primary !important;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+
+    &:hover {
+      background: rgba($cp-primary, 0.15);
+      box-shadow: 0 0 20px rgba($cp-primary, 0.5);
+      transform: translateY(-2px);
+    }
+
+    &.signout-btn {
+      border-color: $cp-warning;
+      color: $cp-warning !important;
+      
+      &:hover {
+        background: rgba($cp-warning, 0.15);
+        box-shadow: 0 0 20px rgba($cp-warning, 0.5);
+      }
+    }
+  }
+}
+
+// Main Container
+.outer {
+  padding: 50px 20px;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.form-container {
+  background: rgba(18, 18, 26, 0.8);
+  border: 1px solid rgba(0, 243, 255, 0.2);
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 30px rgba(0, 243, 255, 0.1);
+  animation: slideIn 0.6s ease-out;
+
+  h2 {
+    color: $cp-primary;
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+}
+
+// Form Styles
+.form-group {
+  margin-bottom: 20px;
+
+  label {
+    display: block;
+    color: $cp-text;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  .form-control {
+    width: 100%;
+    padding: 12px 16px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid rgba(0, 243, 255, 0.2);
+    border-radius: 8px;
+    color: $cp-text;
+    font-size: 14px;
+    transition: all 0.3s ease;
+
+    &:focus {
+      outline: none;
+      border-color: $cp-primary;
+      box-shadow: 0 0 15px rgba(0, 243, 255, 0.3);
+    }
+
+    &::placeholder {
+      color: rgba($cp-text, 0.5);
+    }
+  }
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, $cp-primary 0%, darken($cp-primary, 10%) 100%);
+  color: $cp-bg-dark;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 243, 255, 0.4);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .form-container {
+    padding: 25px;
+  }
+
+  h2 {
+    font-size: 20px !important;
+  }
+}

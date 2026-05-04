@@ -1,0 +1,67 @@
+<header class="navbar">
+  <a class="navbar-brand">Hello {{ name }}</a>
+
+  <div class="navbar-nav">
+    <div class="nav-item">
+      <button (click)="checkweather()" class="nav-link">
+        Weather Info
+      </button>
+
+      <button (click)="logOut()" class="nav-link signout-btn">
+        Sign out
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <h2 class="mb-4 text-center">Weather Forecast from Database</h2>
+
+  <!-- Search Form -->
+  <div class="row justify-content-center mb-4">
+    <div class="col-md-6">
+      <div class="input-group">
+        <input
+          type="text"
+          #location
+          name="location"
+          placeholder="Enter city name"
+          class="form-control"
+        />
+        <div class="input-group-append">
+          <button
+            (click)="checkWeather(location.value)"
+            class="btn btn-primary"
+          >
+            Search
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Display weather data if available -->
+  <div *ngIf="weatherinfo?.length > 0" class="mt-3">
+    <h3 class="mb-4 text-center">Weather Forecast for {{ location.value }}</h3>
+
+    <!-- Card deck for weather data -->
+    <div class="row">
+      <div
+        *ngFor="let weather of weatherinfo.slice().reverse()"
+        class="col-md-4 mb-4"
+      >
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">{{ weather.date | date : "longDate" }}</h5>
+            <p class="card-text">
+              <strong>Temperature:</strong> {{ weather.temperature }} °C <br />
+              <strong>Condition:</strong> {{ weather.condition }} <br />
+              <strong>Humidity:</strong> {{ weather.humidity }} % <br />
+              <strong>Wind Speed:</strong> {{ weather.windSpeed }} km/h
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
